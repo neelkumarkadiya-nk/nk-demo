@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: "Anurati"; */
+
+}
+html,body{
+    height: 100%;
+    width: 100%;
+       
+}
+#main{
+    display: flex;   
+    height: 100%;
+    width: 100%;
+    
+}
+#left{
+    height: 100%;
+    width: 50%;
+background-image: url("istockphoto-2150852946-612x612.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+ 
+}
+#right{
+    height: 100%;
+    width: 50%;
+    background-image: url("apple.jpg") ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+ 
+}
+#overlay1{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(22, 21, 21, 0.889);
+   
+}
+#center1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    color: aliceblue;
+    transform: translate(-50%,-50%);
+
+
+}
+#center1 h1{
+    font-family: cursive;
+    font-size: 50px;
+    font-weight: 100%;
+}
+#center1 p{
+    font-size: 12px;
+    margin: 20px;
+}
+#center1 button{
+    width:150px;
+    height: 40px;
+    background-color: transparent;
+    color: #fff;
+
+}
+#center1 button:hover{
+    background-color: rgba(243, 244, 247, 0.379);
+}
+#overlay2{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(238, 233, 233, 0.855);
+   
+}
+#center2{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    color: rgba(10, 10, 10, 0.955);
+    transform: translate(-50%,-50%);
+
+
+}
+#center2 h1{
+    font-family: cursive;
+    font-size: 50px;
+    font-weight: 100%;
+}
+#center2 p{
+    font-size: 12px;
+    margin: 20px;
+}
+#center2 button{
+    width:150px;
+    height: 40px;
+    background-color: transparent;
+    color: #060606;
+
+}
+#center2 button:hover{
+    background-color: rgba(0, 3, 11, 0.633);
+}
+

@@ -1,0 +1,229 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat"; 
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    color: white;
+    background-color: #82616d;
+}
+#mtext{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: transparent;
+    z-index: 99;
+}
+#mtext h1{
+    font-size: 10vw;
+    font-family: "Gilroy";
+    font-weight: 100;
+    white-space: nowrap;
+    user-select: none;
+
+}
+#mtext h3{
+    font-size: 4vw;
+    font-family: "Voyage";
+    font-weight: 100;
+    white-space: nowrap;
+    user-select: none;
+    line-height: 1;
+}
+ 
+#left{
+    overflow: hidden;
+    position: relative;
+    height: 100%;
+    width: 40%;
+    /* background-color: rgba(134, 22, 22, 0.6); */
+}
+#nav{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    padding: 50px 60px;
+    gap: 100px;
+    color: white;
+
+}
+#nav h3{
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 5px;
+}
+#nav a{
+    font-family: "Montserrat";
+    text-decoration: none;
+    color: white;
+    font-size: 10px;
+}
+#lcenterimg{
+    position:absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-image: url("ro1.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 45%;
+    height: 55%;
+    background-color: blueviolet;
+    border-radius: 15px;
+}
+#lcenterimg #text{
+    display: flex;
+    position: absolute;
+    top: 110%;
+    width: 100%;
+    height: 50px;
+    color: white;
+    /* background-color: brown; */
+
+}
+
+#text #lpart{
+    width: 30%;
+    /* height: 20px; */
+    /* background-color: blue; */
+}
+#lpart h5{
+    line-height: 20px;
+    font-weight: 400;
+    margin-bottom: 5px;
+
+}
+#text #rpart{
+    width: 70%;
+    /* height: 20px; */
+    /* background-color: rgb(0, 255, 247); */
+}
+#rpart p{
+    font-weight: 300;
+    font-size: 9px;
+    line-height: 20px;
+    margin-bottom: 5px;
+    color: white;
+}
+#scroll {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    bottom: -10px;
+    left:10%;
+    transform-origin: 0% 50%;   
+    transform: rotate(-90deg);
+    gap: 20px;
+    
+
+}
+#scroll #line{
+    height: 2px;
+    width: 100px;
+    background-color: white;
+
+}
+#scroll h4{
+    letter-spacing: 10px;
+    text-transform: uppercase;
+    color: white;
+    font-size: 10px;
+}
+
+#center{
+    height: 100%;
+    width: 50%;
+    background-image: url("ro2.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: rgba(15, 222, 57, 0.6);
+    position: relative;
+}
+#center #card{
+    display: flex;
+    align-items: center;
+    background-color: red;
+    width: 300px;
+    height: 170px;
+    position: absolute;
+    right: -5%;
+    bottom: 5%;
+
+
+}
+#card #icon{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    width: 20%;
+    height: 100%;
+    background-color: rgb(247, 244, 244);
+
+}
+#icon i{
+    color: rgb(9, 9, 9);
+    font-size: 30px;
+    
+}
+#icon i:hover{
+    color: rgb(18, 16, 16);
+    background-color: pink;
+    border:1px solid rgb(53, 52, 52);
+    border-radius: 5px;
+}
+#card #cimg{
+    width: 80%;
+    height: 100%;
+    background-image: url("ro3.avif");
+    /* background-image: url("https://plus.unsplash.com/premium_photo-1670426500778-80d177da0973?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI4fHx8ZW58MHx8fHx8"); */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#right{
+    height: 100%;
+    width: 5%;
+    background-color: #82616d;
+}
+#relem{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    width: 100;
+    height: 70%;
+    padding: 50px 0;
+    /* background-color: red; */
+}
+#relem #rlink{
+    display:flex;
+    gap: 50px;
+
+    transform:  translatey(-150px) rotate(-90deg);
+
+
+}
+
+#rlink a{
+    color: white;
+    text-decoration: none;
+    font-weight: 400;
+    font-size:12px;
+
+
+}
